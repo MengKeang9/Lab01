@@ -1,6 +1,6 @@
 # Lab01
 For Learning
-MY Name is Keang MengKeang
+MY Name is Keng MengKeang
 I'm a Student(Year 2)
 I'm Study at RUPP
 MY Major is Information Technology Engineering
